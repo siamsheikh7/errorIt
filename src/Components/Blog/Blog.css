@@ -1,0 +1,43 @@
+.blog-header-cls h1{
+    font-size: 35px;
+    font-weight: 600;
+}
+.blog-header-cls hr{
+    width: 160px;
+}
+.blog-img img{
+    width: 100%;
+}
+.blog-box{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #ffffff13;
+    padding-bottom: 2rem;
+}
+.blog-head h1{
+    font-size: 25px;
+    padding: 25px 0px;
+}
+.blog-pera p{
+    font-size: 16px;
+   color: #f3f2f2ab;
+}
+.like{
+   padding-left: 70px;
+   font-size: 20px;
+   cursor: pointer;
+}
+.comment{
+    padding-left: 70px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.forward{
+    padding-left:70px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.blog-section{
+    padding-bottom: 4rem;
+}

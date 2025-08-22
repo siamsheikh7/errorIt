@@ -1,0 +1,42 @@
+.HomeNewletters{
+    background: #fff;
+    color: #000;
+}
+.HomeNewletters-section-part{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4rem;
+}
+.HomeNewletters-section-header h1{
+    font-size: 40px;
+    font-weight: 700;
+    color: #000;
+}
+.HomeNewletters-section-header{
+    padding-bottom: 7px;
+}
+.HomeNewletters-section-from input{
+    width: 300px;
+    padding: 8px 13px;
+    border: 1px solid #000;
+    border-radius: 20px 0px 0px 20px;
+    color: #000;
+    background: transparent;
+}
+.HomeNewletters-section-from button{
+    padding: 8px 13px;
+    border: none;
+    border-radius: 0px 20px 20px 0px;
+    color: #fff;
+    background: #000;
+    cursor: pointer;
+}
+.HomeNewletters-section-header p{
+    font-size: 16px;
+    color: #000;
+    padding-top: 15px;
+}
+.HomeNewletters-section-from{
+    padding-bottom: 4rem;
+}

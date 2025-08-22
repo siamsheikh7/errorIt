@@ -1,0 +1,118 @@
+.AboutSeo{
+    background: #fff;
+    color: #000;
+}
+.aboutseo-img{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.aboutseo-img img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+.aboutseo-icons{
+    padding-top: 2rem;
+}
+.aboutseo-icons-box button{
+   display: inline-block;
+	height: 41px;
+	width: 41px;
+	font-size: 16px;
+	color: #404040;
+	border: 1px solid #ededed;
+	border-radius: 50%;
+	line-height: 38px;
+	text-align: center;
+	background: #ffffff;
+	-webkit-transition: all, 0.3s;
+	-moz-transition: all, 0.3s;
+	-ms-transition: all, 0.3s;
+	-o-transition: all, 0.3s;
+	transition: all, 0.3s;
+	margin-right: 10px;
+}
+.aboutseo-icons-box button:last-child{
+    margin-right: 0;
+}
+.aboutseo-icons-box button:hover{
+    background: #7fad39;
+	color: #ffffff;
+	border-color: #ffffff;
+}
+.aboutseo-details h1{
+    font-size: 44px;
+    font-weight: 700;
+}
+.aboutseo-details p{
+    font-size: 17px;
+    color: #0000009a;
+}
+.aboutseo-details p span{
+    color: red;
+}
+.aboutseo-icon-1st a{
+    font-size: 17px;
+    color: #000;
+}
+.aboutseo-icon-1st a i{
+    font-size: 20px;
+    padding: 0px 13px;
+}
+.aboutseo-icon-2nd a{
+    font-size: 17px;
+    color: #000;
+}
+.aboutseo-icon-2nd a i{
+   font-size: 20px;
+   padding: 0px 13px;
+}
+.aboutseo-icon-2nd{
+    margin-top: 15px;
+}
+.aboutseo-2nd{
+    padding-left: 15px;
+}
+.aboutseo-button{
+    margin-top: 25px;
+}
+.aboutseo-button a button{
+    padding: 7px 13px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+}
+.aboutseo-button a button:hover{
+    color: #ffffff;
+    background: color-mix(in srgb, #ce1212, transparent 15%);
+    transition: .3s ease-in-out;
+}
+
+.aboutseo-header{
+    width: 450px;
+    margin-bottom: 5rem;
+}
+.aboutseo-header-heading p{
+    font-size: 16px;
+    color: rgba(219, 12, 12, 0.927);
+    font-weight: 700;
+}
+.aboutseo-header-heading h1{
+    font-size: 35px;
+    font-weight: 700;
+}
+.aboutseo-header-heading hr{
+    width: 150px;
+    margin-bottom: 2rem;
+}
+.aboutseo-header-pera p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #000000d3;
+}
+
+

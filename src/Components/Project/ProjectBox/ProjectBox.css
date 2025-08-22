@@ -1,0 +1,237 @@
+.ProjectBox{
+    background: #fff;
+    color: #000;
+}
+.author_rating .rating a{
+    color: #ff663b;
+}
+.single_special_cource img{
+    width: 100%;
+}
+.single_special_cource{
+    margin: 25px 0px;
+}
+.ProjectBox-button-btn{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 3rem;
+    padding-top: 2rem;
+}
+.ProjectBox-button-btn a button{
+    padding: 9px 19px;
+    background: #e20404a9;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+}
+.author_rating{
+    text-align: center;
+}
+.ProjectBox-button-btn a button:hover{
+    background: transparent;
+    color: #000;
+    transition: 0.5s ease-in-out;
+    border: 1px solid #000;
+}
+.author_rating p span{
+    font-size: 14px;
+}
+.ProjectInfo-header{
+    width: 450px;
+}
+.projectinfo-heading hr{
+    width: 200px;
+}
+.project-reviews{
+    padding-top: 1rem;
+}
+.projects-target{
+    display: inline-flex;
+}
+.project-box h1{
+    font-size: 22px;
+    margin: 50px;
+    cursor: pointer;
+}
+.project-reviews .project-box h1{
+    width: 120px;
+    height: 45px;
+    color: #fff;
+    background: #ff663b;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px 10px;
+}
+.project-reviews .project-box h1:hover{
+    background: #000;
+    color: #fff;
+    transition: 0.6s ease-in-out;
+    border: 1px solid #000;
+}
+.author_rating .rating a{
+    text-align: center !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+.special_cource_text .btn_4{
+    padding: 8px 11px;
+    background: #ff663b;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+@media (max-width: 576px) {
+  /* line 17, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */
+.single_special_cource {
+    margin-bottom: 20px;
+  }
+  /* line 22, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */
+.single_special_cource .special_img {
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+  /* line 17, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */
+.single_special_cource {
+    margin-bottom: 20px;
+  }
+  /* line 31, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */
+  .single_special_cource .special_img {
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  /* line 17, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */
+ .single_special_cource {
+    margin-bottom: 20px;
+  }
+}
+
+
+.single_special_cource .special_cource_text {
+  padding: 35px 35px 40px;
+  border: 1px solid #edeff2;
+  border-top: 0px;
+}
+@media (max-width: 576px) {
+  .single_special_cource .special_cource_text {
+    padding: 20px 15px 15px;
+  }
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+ .single_special_cource .special_cource_text {
+    padding: 20px 15px 15px;
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1200px) {
+  .single_special_cource .special_cource_text {
+    padding: 20px 15px 15px;
+  }
+}
+
+.single_special_cource .special_cource_text h4 {
+  float: right;
+  color: #ff663b;
+  font-weight: 600;
+}
+.single_special_cource .special_cource_text h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+}
+.single_special_cource .special_cource_text h3:hover {
+  color: #ff663b;
+}
+
+@media (max-width: 576px) {
+ .single_special_cource .special_cource_text h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+  }
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+ .single_special_cource .special_cource_text h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+}
+.single_special_cource .special_cource_text .author_info {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 23px;
+  margin-top: 23px;
+  border-top: 1px solid #edeff2;
+}
+.single_special_cource .special_cource_text .author_info .author_img {
+  position: relative;
+  padding-left: 60px;
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+ .single_special_cource .special_cource_text .author_info .author_img {
+    padding-left: 53px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+ .single_special_cource .special_cource_text .author_info .author_img {
+    padding-left: 53px;
+  }
+}
+.single_special_cource .special_cource_text .author_info .author_img img {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.single_special_cource .special_cource_text .author_info .author_img p {
+  color: #556172;
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+.single_special_cource .special_cource_text .author_info .author_img p {
+    font-size: 12px;
+  }
+}
+
+/* line 130, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */
+.special_cource .single_special_cource .special_cource_text .author_info .author_img h5 a {
+  color: #0c2e60;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+ .single_special_cource .special_cource_text .author_info .author_img h5 a {
+    font-size: 14px;
+  }
+}
+
+
+/* line 145, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */
+.single_special_cource .special_cource_text .author_info .author_rating .rating a {
+  margin-left: 5px;
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+  /* line 145, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */
+  .single_special_cource .special_cource_text .author_info .author_rating .rating a {
+    margin-left: 0px;
+  }
+}
+
+/* line 157, E:/172 Etrain Education/172_Etrain_Education_html/sass/_special_cource.scss */

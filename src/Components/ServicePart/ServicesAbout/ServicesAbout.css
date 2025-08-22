@@ -1,0 +1,49 @@
+.services-about-first-img img{
+    width: 100%;
+}
+.ServicesAbout{
+    background: #fff;
+    color: #000;
+}
+.services-about-text-box p{
+    font-size: 18px;
+    color: #e90000e6;
+    font-weight: 600;
+
+}
+.services-img{
+    padding-top: 4.2rem;
+}
+.services-about-text-box h1{
+    font-size: 35px;
+    font-weight: 600;
+    padding: 12px 0px;
+}
+.services-about-pera p{
+    font-size: 16px;
+    color: #000000b4;
+    font-weight: 400;
+}
+.services-about-experience-box{
+    border-left: 5px solid #ea0505d2;
+    padding: 14px 0px;
+}
+.services-about-experience-box h1{
+    font-size: 38px;
+    font-weight: 600;
+    padding: 0px 14px;
+}
+.services-about-experience-box h1 span{
+    font-size: 25px;
+}
+.services-about-btn{
+    margin-top: 30px;
+}
+.services-about-btn button{
+    padding: 8px 17px;
+    background: #e70404da;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+
+}

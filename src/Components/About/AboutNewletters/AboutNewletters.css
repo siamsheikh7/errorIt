@@ -1,0 +1,35 @@
+.AboutNewletters-section-part{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4rem;
+}
+.AboutNewletters-section-header h1{
+    font-size: 40px;
+    font-weight: 700;
+    color: #fff;
+}
+.AboutNewletters-section-header{
+    padding-bottom: 1.7rem;
+}
+.AboutNewletters-section-from input{
+    width: 300px;
+    padding: 8px 13px;
+    border: none;
+    border-radius: 20px 0px 0px 20px;
+    color: #000;
+    background: #fff;
+}
+.AboutNewletters-section-from button{
+    padding: 8px 13px;
+    border: none;
+    border-radius: 0px 20px 20px 0px;
+    color: #fff;
+    background: #ed0505cf;
+    cursor: pointer;
+}
+.AboutNewletters-section-header p{
+    font-size: 16px;
+    color: #fff;
+    padding-top: 8px;
+}

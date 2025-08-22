@@ -1,0 +1,41 @@
+.clients-details{
+    text-align: center;
+    padding-bottom: 3rem;
+}
+.clients-details-chat-header h1{
+    font-size: 45px;
+    font-weight: 700;
+}
+.clients-inbox-details-navber-pic{
+    display: inline-flex;
+}
+.clients-inbox-details-pic{
+    align-items: right;
+    text-align: right;
+    justify-content: right;
+    
+}
+.clients-inbox-details-pic img{
+    width: 50%;
+}
+.clients-inbox-details-name{
+    padding-left: 15px;
+}
+.clients-inbox-details-name h1{
+    font-size: 30px;
+    font-weight: 700;
+}
+.clients-inbox-details-name p{
+    color: #ffffffbd;
+    font-size: 15px;
+}
+.clients-inbox-details{
+    border: 1px solid #ddd;
+    padding: 40px 50px;
+}
+.clients-inbox-details-setting {
+    padding-left: 630px;
+}
+.clients-inbox-details-setting-part a{
+    font-size: 35px;
+}

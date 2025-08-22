@@ -1,0 +1,30 @@
+
+.contact {
+	padding-top: 80px;
+	padding-bottom: 50px;
+}
+
+.contact__widget {
+	margin-bottom: 30px;
+}
+
+.contact__widget span {
+	font-size: 36px;
+	color: #7fad39;
+}
+
+.contact__widget h4 {
+	color: #fff;
+	font-weight: 700;
+	margin-bottom: 6px;
+	margin-top: 18px;
+}
+
+.contact__widget p {
+	color: #f7f6f6aa;
+	margin-bottom: 0;
+}
+.spad {
+	padding-top: 100px;
+	padding-bottom: 100px;
+}

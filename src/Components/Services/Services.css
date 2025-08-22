@@ -1,0 +1,53 @@
+.Services-header{
+    width: 500px;
+}
+.Services-p p{
+    color: #f80707ec;
+}
+.services-header-h1 h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+.services-header-h1 hr{
+    width: 200px;
+}
+.services-pera p{
+   font-size: 16px;
+   color: #f3f2f2ab;
+   
+}
+.services-img img{
+    width: 50%;
+    height: 40%;
+}
+.Services-box{
+    color: #fff;
+    background: #56565662;
+    padding: 15px 10px;
+    margin: 15px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 5px;
+}
+.services-box-text .services-h h1{
+    font-size: 30px;
+    font-weight: 700;
+    padding: 18px 0px;
+
+}
+.services-pera p{
+    font-size: 16px;
+}
+.services-btn a button{
+    padding: 6px 12px;
+    background:#fd0b0b60;
+    border: 1px solid #fff;
+    color: #fff;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.Services{
+    padding-bottom: 5rem;
+}

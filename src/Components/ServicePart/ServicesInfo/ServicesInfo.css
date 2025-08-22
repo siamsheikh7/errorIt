@@ -1,0 +1,25 @@
+.services-box-info{
+    padding: 10px 15px;
+    background: #ffffff16;
+    color: #fff;
+    margin: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+}
+.services-header-h h1{
+    font-size: 23px;
+    font-weight: 700;
+    padding-top: 15px;
+    padding-bottom: 7px;
+}
+.Services-header hr{
+    width: 150px;
+}
+.services-pera p{
+    font-size: 16px;
+   color: #f3f2f2ab;
+}
+.services-box{
+    padding: 25px 0px;
+}

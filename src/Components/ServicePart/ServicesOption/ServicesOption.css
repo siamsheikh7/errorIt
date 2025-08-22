@@ -1,0 +1,123 @@
+.ServicesOption{
+    background: #fff;
+    color: #000;
+}
+.services-option-heading{
+    text-align: center;
+}
+.services-option-heading h1{
+    font-size: 35px;
+    font-weight: 600; 
+}
+.services-option-img img{
+    width: 100%;
+}
+.services-option-rating{
+    display: inline-flex;
+}
+.services-option-code h1{
+    font-size: 20px;
+    font-weight: 500;
+}
+.services-option-code{
+    display: inline-flex;
+}
+.services-option-text{
+    border: 1px solid #00000011;
+}
+.services-option-section{
+    padding-top: 4rem;
+}
+.services-option-padding{
+    padding: 15px 20px;
+}
+.services-option-text-section h1{
+    font-size: 32px;
+    font-weight: 600;
+}
+.services-option-text-pera p{
+    font-size: 16px;
+    color: #000000ba;
+}
+
+.sevices-react-box{
+    padding: 3px 14px;
+    background: #03d4ebe7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; 
+    text-align: center;
+}
+.sevices-react-box h1{
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 3px;
+}
+.sevices-nodejs-box{
+    padding: 3px 14px;
+    background: #eb031ee7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; 
+    text-align: center;
+    margin: 0px 16px;
+}
+.sevices-nodejs-box h1{
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 3px;
+    text-align: center;
+}
+.sevices-php-box{
+    padding: 3px 15px;
+    background: #eb03c4e7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; 
+    text-align: center;
+    margin: 0px 4px;
+}
+.sevices-php-box h1{
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 3px;
+    text-align: center;
+}
+.services-option-text-section{
+    padding-top: 25px;
+}
+.services-option-view{
+    padding-top: 2rem;
+    border-left: 4px solid #e30606e8;
+}
+.services-option-view h1{
+    padding-left: 1.2rem;
+    font-size: 35px;
+    font-weight: 600;
+}
+.services-option-view p{
+    padding-left: 1.2rem;
+    color: #000000ba;
+}
+.services-option-rating i{
+    color: #e45a05d3;
+}
+.services-option-rating h6{
+    padding-left: 1rem;
+    margin-top: 5px;
+}
+.services-option-button{
+    padding-top: 2rem;
+    text-align: center;
+}
+.services-option-button button{
+    padding: 8px 15px;
+    background: #e45a03f0;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

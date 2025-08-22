@@ -1,0 +1,64 @@
+.Work{
+    color: #f80707ec;
+    font-weight: 700;
+}
+.Work-header h1{
+    font-size: 35px;
+    font-weight: 600;
+}
+.Work-header hr{
+    width: 200px;
+}
+.Work-pera{
+    padding-top: 1.2rem;
+}
+.work-btn{
+    margin-bottom: 4rem;
+}
+.Work-pera p{
+    font-size: 16px;
+    color: #f3f2f2ab;
+}
+.runing-project-header h2{
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffffdb;
+}
+.runing-project-header hr{
+    width: 100px;
+}
+.total-work{
+    padding-top: 2rem;
+}
+.runing-project-box{
+    display: inline-flex;
+}
+.runing-project-box p{
+    font-size: 17px;
+  color: #ffffffdb;
+}
+.runing-project-box h5{
+    padding-left: 30px;
+    color: #ffffffdb;
+}
+.hr-text{
+    display: inline-flex;
+}
+.work-hover:hover{
+    background: #ffffff13;
+    color: #000;
+}
+.work-btn{
+    align-items: center;
+    text-align: center;
+}
+.work-btn a button{
+    padding: 7px 13px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+}
+.runing-project-header{
+    padding: 35px 0px;
+}

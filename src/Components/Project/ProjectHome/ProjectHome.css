@@ -1,0 +1,24 @@
+.ProjectHome{
+    background: #fff;
+    color: #000;
+}
+.project-imgs  img{
+    width: 100%;
+}
+.project-home-side-img img{
+    width: 100%;
+}
+.project-home-details-section h1{
+    font-size: 42px;
+    font-weight: 600;
+}
+.project-home-pera p{
+    color: #0000009f;
+}
+.project-hemo-details a{
+    cursor: pointer;
+    color: #0000009f;
+}
+.project-home-side-img{
+    padding-top: 7px;
+}

@@ -1,0 +1,65 @@
+.project-language-details{
+    display: inline-flex;
+}
+.pps{
+    margin-left: 20px;
+    background: #05fc89d0;
+    padding: 0px 9px;
+    border: none;
+    border-radius: 3px;
+    font-size: 16px;
+}
+.NodeJs{
+    background: #d1f504a1;
+    padding: 0px 9px;
+    border: none;
+    border-radius: 3px;
+    margin-left: 20px;
+    font-size: 16px;
+
+}
+.React{
+    background: #05ede5ba;
+    padding: 0px 9px;
+    border: none;
+    border-radius: 3px;
+    font-size: 16px;
+}
+.project-img img{
+    width: 100%;
+}
+.project-details-target{
+    border: 1px solid #ffffff41;
+    margin: 20px;
+    padding: 10px 10px;
+    
+}
+.projects-header h1{
+    font-size: 21px;
+    font-weight: 700;
+    margin: 15px 0px;
+}
+.project-buttun{
+    text-align: center;
+
+}
+.project-post-details{
+    font-size: 14px;
+    color: #ffffff8e;
+}
+.project-pera{
+    margin-top: 10px;
+}
+.project-pera p{
+    font-size: 15px;
+    color: #ffffffe2;
+}
+.project-buttun a button{
+    padding: 6px 9px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+}

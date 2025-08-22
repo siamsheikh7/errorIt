@@ -1,0 +1,129 @@
+.ProjectList{
+    background: #fff;
+    color: #000;
+}
+.project-list-box{
+    padding-top: 3rem;
+}
+.project-listing{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.project-plan{
+    background: rgba(245, 4, 4, 0.867);
+    border-radius: 5px;
+    color: #fff;
+}
+.project-listing h1{
+    font-size: 25px;
+    font-weight: 700;
+}
+.project-listing hr{
+    width: 140px;
+}
+.project-list-nabvar-section{
+    width: 100%;
+    height: 150px;
+    border: 1px solid #0000000f;
+    padding: 60px 13px;
+    text-align: center;
+    background: #00000000;
+    color: #000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.project-list-nabvar-section:hover{
+    border: none;
+    background: rgba(245, 4, 4, 0.867);
+    padding: 60px 13px;
+    text-align: center;
+    transition: 0.6s ease-in-out;
+    color: #fff;
+    cursor: pointer;
+}
+.Project-list-heading hr{
+    width: 150px;
+}
+.project-listing h1 span{
+    font-size: 14px;
+}
+.project-listing-icons i{
+    color: #fff;
+    font-size: 35px;
+}
+.project-list-border {
+    padding-bottom: 3rem;
+}
+.project-list-show-name{
+    display: inline-flex;
+}
+.project-list-name h1{
+    font-size: 19px;
+    font-weight: 600;
+    
+}
+.project-list-icons i{
+    width: 80px;
+    height: 20px;
+    font-size: 36px;
+}
+.project-list-name{
+    padding-left: 10px;
+}
+.project-list-show-name{
+    padding: 20px 0px;
+}
+.project-list-time{
+    padding: 20px 0px;
+    text-align: center;
+}
+.project-list-time h1{
+    font-size: 19px;
+    text-align: center;
+}
+.project-list-pera p{
+    font-size: 15px;
+}
+.project-list-hover{
+    border: 1px solid #00000008;
+    cursor: pointer;
+    color: #000000bc;
+}
+.project-list-hover:hover{
+    background: #e10202d2;
+    color: #fff;
+    transition: 0.5 ease-in-out;
+}
+.project-list-btn{
+    text-align: center;
+    padding-top: 3rem;
+}
+.project-list-btn button{
+    padding: 8px 19px;
+    background: #e70404e5;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+.Project-list-heading{
+    width: 400px;
+}
+.Project-list-heading h1{
+    font-weight: 600;
+    font-size: 35px;    
+}
+.Project-list-heading p{
+    padding-top: 1rem;
+    color: #000000ac;
+}
+.project-list-day{
+    padding-bottom: 0.5rem;
+}
+.project-list-day h1{
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+
